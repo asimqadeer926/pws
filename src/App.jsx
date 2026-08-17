@@ -4,7 +4,7 @@ const faqData = [
   {
     num: "01",
     question: "How is Pearl Windows different from local uPVC?",
-    answer: "Most local uPVC is thin-walled and non-UV, and yellows, chalks, and warps within a few summers. Pearl is imported, certified to EN 13245, built with 2.2–2.5mm walls, and backed by a written 10-year guarantee against exactly those failures."
+    answer: "Most local uPVC is thin-walled and non-UV, and yellows, chalks, and warps within a few summers. Pearl Windows is imported from China, certified to German standard EN 13245, built with 2.2–2.5mm walls, and backed by a written 10-year guarantee against exactly those failures."
   },
   {
     num: "02",
@@ -394,7 +394,7 @@ export default function App() {
             <span className="bracket br"></span>
           </div>
           <div className="wrap">
-            <div className="eyebrow reveal">European standard EN 13245 certified</div>
+            <div className="eyebrow reveal">Premium Chinese uPVC &middot; German Standard EN 13245</div>
             <h1>
               <span className="mask"><span data-stagger="">PEARL</span></span>
               <span className="mask" style={{ "fontSize": "0.26em", "letterSpacing": "-0.03em", "lineHeight": "1" }}>
@@ -410,17 +410,17 @@ export default function App() {
             </div>
             <div className="sub">
               <div className="lede reveal">
-                German-standard uPVC window &amp; door systems. Built for{" "}
+                Chinese-manufactured, German-standard uPVC window &amp; door systems. Built for{" "}
                 <strong style={{ "fontWeight": "600", "color": "#ffc85c" }}>
-                  Pakistan’s sun &amp; monsoon climate
+                  Pakistan's sun &amp; monsoon climate
                 </strong>
                 .
               </div>
               <div className="reveal" style={{ "display": "flex", "flexDirection": "column", "alignItems": "flex-end", "gap": "14px" }}>
                 <div className="meta">
-                  Up to 2.5mm wall thickness
+                  Made in China &middot; EN 13245 certified
                   <br />
-                  10-year fade guarantee
+                  Up to 2.5mm wall &middot; 10-year guarantee
                 </div>
               </div>
             </div>
@@ -746,7 +746,7 @@ export default function App() {
                 </div>
                 <div className="pt"><span className="g">Extrusion</span></div>
                 <div className="pd">
-                  Imported genuine factory-stamped anti-UV uPVC lengths.
+                  Imported genuine factory-stamped anti-UV uPVC lengths from China.
                 </div>
                 <div className="pbar"></div>
               </div>
@@ -872,7 +872,7 @@ export default function App() {
           <div className="marq" style={{ "marginTop": "0" }}>
             <div className="track">
               <span>
-                German specification
+                Chinese profile · German specification
                 <span className="o">·</span>
                 EN 13245 certified
                 <span className="o">·</span>
@@ -890,7 +890,7 @@ export default function App() {
                 <span className="o">·</span>
               </span>
               <span>
-                German specification
+                Chinese profile · German specification
                 <span className="o">·</span>
                 EN 13245 certified
                 <span className="o">·</span>
@@ -1212,7 +1212,7 @@ export default function App() {
               </p>
               <p className="reveal" style={{ "color": "var(--muted)", "fontSize": "clamp(15px,1.6vw,18px)", "lineHeight": "1.6" }}>
                 Two decades later that name means the same thing: imported
-                profiles engineered to a European standard. Pearl Window Systems
+                Chinese profiles engineered to a European standard. Pearl Window Systems
                 carries the legacy forward as the exclusive source of the genuine,
                 factory-branded Pearl Windows profile in Pakistan — never loose
                 local extrusion under a borrowed name.
@@ -1589,7 +1589,7 @@ export default function App() {
           </div>
           <div className="base">
             <span>
-              © 2026 Pearl Window Systems. German-standard uPVC since 2004.
+              © 2026 Pearl Window Systems. Chinese profile · German standard · Since 2004.
             </span>
           </div>
         </div>

@@ -9,7 +9,7 @@ const faqData = [
   {
     num: "02",
     question: 'Is it really "exclusive"?',
-    answer: "Yes, and it's documented — the factory has certified Pearl as the sole brand owner and authorized distributor of the Pearl Windows profile in Pakistan."
+    answer: "Yes, and it's documented — the factory has certified Pearl Window Systems as the sole brand owner and authorized distributor of the Pearl Windows profile in Pakistan."
   },
   {
     num: "03",
@@ -439,7 +439,7 @@ export default function App() {
                   </h2>
                 </div>
                 <p className="lead reveal" style={{ color: "var(--muted)", maxWidth: "42ch", fontSize: "clamp(15px,1.5vw,18px)" }}>
-                  It isn't one feature that makes Pearl last twenty years. It's every joint, seal, and alloy working together. Here's what's actually inside.
+                  It isn't one feature that makes Pearl Windows last twenty years. It's every joint, seal, and alloy working together. Here's what's actually inside.
                 </p>
               </div>
 
@@ -924,7 +924,7 @@ export default function App() {
               </h2>
               <p>
                 Casement, sliding, tilt &amp; turn, arch — all manufactured with
-                factory-stamped Pearl uPVC profiles and CHUGN hardware.
+                factory-stamped Pearl Windows uPVC profiles and CHUGN hardware.
               </p>
               <div style={{ "marginTop": "22px", "display": "grid", "gridTemplateColumns": "repeat(2,minmax(0,1fr))", "gap": "10px 24px", "fontFamily": "var(--mono)", "fontSize": "11.5px", "letterSpacing": "0.06em", "color": "var(--muted)" }}>
                 <div>60 Series casement — in / out</div>
@@ -953,7 +953,7 @@ export default function App() {
         </section>
 
 
-        <section id="direct" className="pin" data-idx="Engine" style={{ "height": "440vh" }}>
+        <section id="direct" className="pin" data-idx="Engine" style={{ "height": "280vh" }}>
 
           <div className="pinStick">
             <div className="wrap lg:pr-[36vw]" style={{ "width": "100%" }}>
@@ -1087,7 +1087,7 @@ export default function App() {
                 </div>
                 <div id="pmItems" style={{ "display": "flex", "flexDirection": "column", "gap": "8px", "maxHeight": "430px", "overflowY": "auto" }}></div>
                 <div style={{ "marginTop": "14px", "fontFamily": "var(--mono)", "fontSize": "10.5px", "letterSpacing": "0.1em", "color": "#8a8d99" }}>
-                  Cross-sections sourced from the official Pearl technical sheet.
+                  Cross-sections sourced from the official Pearl Windows technical sheet.
                 </div>
               </div>
             </div>
@@ -1559,32 +1559,35 @@ export default function App() {
               PEARL{" "}
               <span style={{ "color": "#e0242c" }}>WINDOWS</span>
             </div>
-            <div className="cols">
-              <div className="col">
-                <h4>System</h4>
-                <a href="#hero">Overview</a>
-                <a href="#spec">Specs</a>
-                <a href="#glass">Types</a>
-                <a href="#embed">Catalog</a>
-                <a href="#faq">FAQ</a>
+            <div style={{ "display": "flex", "justifyContent": "space-between", "alignItems": "center", "width": "100%", "gap": "40px", "marginTop": "clamp(24px, 4vh, 48px)", "flexWrap": "wrap" }}>
+              <div className="cols">
+                <div className="col">
+                  <h4>System</h4>
+                  <a href="#hero">Overview</a>
+                  <a href="#spec">Specs</a>
+                  <a href="#glass">Types</a>
+                  <a href="#embed">Catalog</a>
+                  <a href="#faq">FAQ</a>
+                </div>
+                <div className="col">
+                  <h4>Verified</h4>
+                  <a href="#proof">EN 13245 audit</a>
+                  <a href="/certs/Pearl%20Windows%20Technical%20sheet%20MES.pdf">
+                    PDF spec sheet
+                  </a>
+                  <a href="#cta">Request a quote</a>
+                </div>
+                <div className="col">
+                  <h4>Showroom</h4>
+                  <a href="#cta">Ch. Akram Market, GT Road, Swan, Islamabad</a>
+                  <a href="mailto:pearlwindowsystemspk@gmail.com">
+                    pearlwindowsystemspk@gmail.com
+                  </a>
+                  <a href="tel:+923122220087">+92 312 2220087</a>
+                  <a href="tel:+923135822087">+92 313 5822087</a>
+                </div>
               </div>
-              <div className="col">
-                <h4>Verified</h4>
-                <a href="#proof">EN 13245 audit</a>
-                <a href="/certs/Pearl%20Windows%20Technical%20sheet%20MES.pdf">
-                  PDF spec sheet
-                </a>
-                <a href="#cta">Request a quote</a>
-              </div>
-              <div className="col">
-                <h4>Showroom</h4>
-                <a href="#cta">Ch. Akram Market, GT Road, Swan, Islamabad</a>
-                <a href="mailto:pearlwindowsystemspk@gmail.com">
-                  pearlwindowsystemspk@gmail.com
-                </a>
-                <a href="tel:+923122220087">+92 312 2220087</a>
-                <a href="tel:+923135822087">+92 313 5822087</a>
-              </div>
+              <img src="/logo.png" alt="Pearl Window Systems" style={{ "height": "clamp(130px, 18vw, 240px)", "maxWidth": "min(380px, 40vw)", "width": "auto", "display": "block", "objectFit": "contain", "flexShrink": "0", "alignSelf": "flex-start", "transform": "translateY(-8px)" }} />
             </div>
           </div>
           <div className="base">

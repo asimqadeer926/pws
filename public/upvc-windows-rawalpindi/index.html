@@ -74,6 +74,24 @@
         ]
       }
     </script>
+    <!-- Google Analytics 4 + Lead Click Tracking -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-2M6V79H761"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-2M6V79H761');
+      document.addEventListener('click', function (e) {
+        var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
+        if (!a) return;
+        var href = a.getAttribute('href') || '';
+        if (href.indexOf('wa.me') !== -1) {
+          gtag('event', 'whatsapp_click', { link_url: href, page_path: location.pathname });
+        } else if (href.indexOf('tel:') === 0) {
+          gtag('event', 'phone_click', { link_url: href, page_path: location.pathname });
+        }
+      });
+    </script>
   </head>
   <body>
     <header class="site-nav">

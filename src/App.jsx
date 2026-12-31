@@ -53,22 +53,6 @@ const sourceScripts = [
     "content": ""
   },
   {
-    "src": "https://www.googletagmanager.com/gtag/js?id=G-2M6V79H761",
-    "type": "",
-    "id": "",
-    "async": true,
-    "defer": false,
-    "content": ""
-  },
-  {
-    "src": "",
-    "type": "",
-    "id": "",
-    "async": false,
-    "defer": false,
-    "content": "\n      window.dataLayer = window.dataLayer || [];\n      function gtag(){dataLayer.push(arguments);}\n      gtag('js', new Date());\n      gtag('config', 'G-2M6V79H761');\n    "
-  },
-  {
     "src": "",
     "type": "",
     "id": "",
